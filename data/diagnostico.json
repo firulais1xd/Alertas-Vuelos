@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-05",
-  "precios": 47,
-  "destinos": 36,
+  "fecha": "2026-12-06",
+  "precios": 53,
+  "destinos": 40,
   "resultados_por_variante": {
-    "precio": 57,
-    "ruta": 47,
-    "por_destino": 103
+    "precio": 53,
+    "ruta": 53,
+    "por_destino": 109
   },
   "telegram": {
     "token_configurado": true,
