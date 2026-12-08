@@ -1,18 +1,18 @@
 {
-  "fecha": "2026-12-06",
-  "precios": 53,
-  "destinos": 40,
+  "fecha": "2026-12-07",
+  "precios": 52,
+  "destinos": 42,
   "resultados_por_variante": {
-    "precio": 53,
-    "ruta": 53,
-    "por_destino": 109
+    "precio": 42,
+    "ruta": 52,
+    "por_destino": 97
   },
   "telegram": {
     "token_configurado": true,
     "chat_id_secreto": true,
     "chat_detectado": false,
     "mensajes_en_bandeja": null,
-    "enviados": 1,
+    "enviados": 2,
     "errores": []
   }
 }
